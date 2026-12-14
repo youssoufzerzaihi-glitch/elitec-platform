@@ -752,7 +752,8 @@ html[lang="ar"] .hero__line--accent,html[lang="ar"] .display em,html[lang="ar"] 
   .status{margin-inline:auto}
   .film__frame{width:172px}
   .footer{text-align:center}
-  .footer__brandcol{align-items:center}
+  .footer__brand{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .brand--footer{justify-content:center}
   .footer__tagline{margin-inline:auto}
   .footer__coords{text-align:center}
   .footer__nav{text-align:center;grid-template-columns:1fr;justify-items:center;gap:26px}
