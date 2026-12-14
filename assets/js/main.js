@@ -535,7 +535,29 @@
     });
   }
 
+  function wireCleanAnchors() {
+    document.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      var link = event.target.closest ? event.target.closest('a[href^="#"]') : null;
+      if (!link) return;
+      var hash = link.getAttribute("href");
+      if (!hash || hash === "#") return;
+      var target = document.querySelector(hash);
+      if (!target) return;
+      event.preventDefault();
+      target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      try {
+        window.history.pushState(null, "", window.location.pathname + window.location.search);
+      } catch (error) { /* file:// histories can refuse pushState */ }
+    });
+  }
+
   function init() {
+    if (window.location.hash && window.history && window.history.replaceState) {
+      try {
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      } catch (error) { /* no-op */ }
+    }
     html.setAttribute("lang", lang);
     html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
     applyTranslations();
@@ -548,6 +570,7 @@
     wireFilters();
     wireLanguage();
     wireScroll();
+    wireCleanAnchors();
     wireTilt();
     wireReveals();
     wireCounters();
