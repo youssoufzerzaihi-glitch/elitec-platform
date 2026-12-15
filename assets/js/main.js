@@ -503,7 +503,7 @@
 
   function wireNavObserver() {
     if (!("IntersectionObserver" in window)) return;
-    var ids = ["club", "archive", "field-notes", "community"];
+    var ids = ["club", "archive", "lab", "field-notes", "community"];
     var sections = ids.map(function (id) { return document.getElementById(id); }).filter(Boolean);
     if (!sections.length) return;
     var links = $$(".nav__link");

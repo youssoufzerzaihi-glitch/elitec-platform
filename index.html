@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400..600&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=19">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -64,6 +64,7 @@
       <nav class="nav" aria-label="Primary">
         <a class="nav__link" href="#club"><span data-i18n="nav.club">The club</span></a>
         <a class="nav__link" href="#archive"><span data-i18n="nav.archive">Events</span></a>
+        <a class="nav__link" href="#lab"><span data-i18n="nav.lab">The Lab</span></a>
         <a class="nav__link" href="#field-notes"><span data-i18n="nav.notes">Field notes</span></a>
         <a class="nav__link" href="#community"><span data-i18n="nav.community">Community</span></a>
       </nav>
@@ -381,6 +382,44 @@
       </div>
     </section>
 
+    <section class="section lab" id="lab">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span data-i18n="lab.eyebrow">The Lab</span></p>
+          <p class="section-head__aside mono" data-i18n="lab.aside">Interactive · 3D in your browser</p>
+        </div>
+
+        <div class="lab__grid">
+          <div class="lab__copy reveal">
+            <h2 class="display">
+              <span data-i18n="lab.titleA">Step into</span><br>
+              <em data-i18n="lab.titleB">the lab.</em>
+            </h2>
+            <p class="lab__lede" data-i18n="lab.lede">ELITEC's interactive workbench: inspect robots in 3D, wire up logic gates, tune a PID loop in the arena, and drive the rovers with code.</p>
+            <ul class="lab__chips">
+              <li class="lab__chip"><span class="mono">3D</span><span data-i18n="lab.chipRobots">Explore the robots, part by part</span></li>
+              <li class="lab__chip"><span class="mono">LAB-A</span><span data-i18n="lab.chipLogic">Logic gates &amp; perceptrons</span></li>
+              <li class="lab__chip"><span class="mono">LAB-B</span><span data-i18n="lab.chipPid">3D PID arena</span></li>
+              <li class="lab__chip"><span class="mono">LAB-C</span><span data-i18n="lab.chipCode">Code the robots yourself</span></li>
+            </ul>
+            <div class="lab__actions">
+              <a class="btn btn--primary" href="lab/index.html">
+                <span data-i18n="lab.cta">Open the lab — full page</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+              <p class="micro" data-i18n="lab.note">Opens full-screen, right here on this site. Nothing to install or download.</p>
+            </div>
+          </div>
+
+          <a class="lab__frame reveal" href="lab/index.html" style="--delay:120ms">
+            <span class="lab__frame-bar mono"><span>ELITEC LAB</span><span data-i18n="lab.frameTag">3D · Live</span></span>
+            <span class="lab__media"><img src="assets/img/lab-preview.jpg" alt="Preview of the ELITEC Lab: a 3D R2 rover with labelled parts and a parts list" width="960" height="600" loading="lazy"></span>
+            <span class="lab__open"><span data-i18n="lab.ctaShort">Open full page</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="section gallery" id="field-notes">
       <div class="container">
         <div class="section-head reveal">
@@ -499,6 +538,7 @@
             <p class="footer__head mono" data-i18n="footer.explore">Explore</p>
             <a href="#club" data-i18n="footer.club">The club</a>
             <a href="#archive" data-i18n="footer.archive">Events</a>
+            <a href="#lab" data-i18n="footer.lab">The Lab</a>
             <a href="#field-notes" data-i18n="footer.notes">Field notes</a>
             <a href="#community" data-i18n="footer.community">Community</a>
           </div>
@@ -551,6 +591,7 @@
         <a href="#club" data-menu-link><span data-i18n="nav.club">The club</span></a>
         <a href="#latest" data-menu-link><span data-i18n="menu.case">Latest case file</span></a>
         <a href="#archive" data-menu-link><span data-i18n="nav.archive">Events</span></a>
+        <a href="#lab" data-menu-link><span data-i18n="nav.lab">The Lab</span></a>
         <a href="#field-notes" data-menu-link><span data-i18n="nav.notes">Field notes</span></a>
         <a href="#community" data-menu-link><span data-i18n="nav.community">Community</span></a>
       </nav>
@@ -612,8 +653,8 @@
     </div>
   </dialog>
 
-  <script src="assets/js/i18n.js?v=12"></script>
+  <script src="assets/js/i18n.js?v=13"></script>
   <script src="assets/js/data.js?v=11"></script>
-  <script src="assets/js/main.js?v=10"></script>
+  <script src="assets/js/main.js?v=11"></script>
 </body>
 </html>
